@@ -22,19 +22,28 @@
   </head>
   <body onload="calculateCovid();">
 
+    <h1>Inputs</h1>
     <div>
-        <input type="number" value="4.0", class="inp" id="prevalance_ratio", onchange="calculateCovid()"/> [Assumed] Ratio of subpopulation per capita covid rates, i.e. (daily vaxed cases / vaxed pop) / (daily unvax cases / unvax pop)
+        <input type="number" value="4.0", class="inp" id="prevalance_ratio", onchange="calculateCovid()"/> [Assumed] Ratio of subpopulation per capita covid rates, i.e. (daily unvaxed cases / unvaxed pop) / (daily vax cases / vax pop)
     </div>
 
     <div>
         <input type="number" value="64.9" class="inp" id="local_vaccination_rate", onchange="calculateCovid()"/> Local vaccination rate [%] (preferably: fully vaccinated, entire population)
     </div>
 
-    <hr>
+    <h1>Predictions</h1>
     <div>
         Predicted total rate multiplier: <span id="total_rate_multiplier">0</span>
     </div>
 
     This is also the [predicted] fraction of current covid patients who are breakthrough cases in your area
+    
+    <h1>Notes</h1>
+    
+    <h2>How to estimate the covid prevalance ratio</h2>
+    I've been using the Marin county data (embeded below; <a href="https://coronavirus.marinhhs.org/surveillance#demographics">link to source</a> where they give more details)
+    <div class='tableauPlaceholder' id='viz1627697452733' style='position: relative'><noscript><a href='https:&#47;&#47;coronavirus.marinhhs.org&#47;'><img alt='Case Rate Public ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CO&#47;COVID-19CasesbyVaccineStatus&#47;CaseRatePublic&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='COVID-19CasesbyVaccineStatus&#47;CaseRatePublic' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;CO&#47;COVID-19CasesbyVaccineStatus&#47;CaseRatePublic&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1627697452733');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='1000px';vizElement.style.height='727px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='1000px';vizElement.style.height='727px';} else { vizElement.style.width='100%';vizElement.style.height='727px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+    
+    Some other regions might have similar data.
   </body> 
 </html>
