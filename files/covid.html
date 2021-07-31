@@ -1,0 +1,40 @@
+<html>
+  <head>
+      <title>Simple Covid Rate Calculator</title>
+      <script>
+        function calculateCovid()
+        {
+        let prevalance_ratio = document.getElementById("prevalance_ratio").value;
+        let local_vaccination_rate = document.getElementById("local_vaccination_rate").value / 100;
+
+        // the true overall rate is `overall_rate_rel` * `case rate among vaccinated` (unobserved)
+        let overall_rate_rel = 1 * local_vaccination_rate + prevalance_ratio*(1-local_vaccination_rate)
+
+        console.log("overall_rate_rel", overall_rate_rel)
+
+        let total_rate_multiplier = overall_rate_rel**-1
+        let total_rate_multiplier_percentage = (100*(overall_rate_rel**-1)).toFixed(1)
+
+        document.getElementById("total_rate_multiplier").innerHTML = total_rate_multiplier_percentage + "%";
+
+        }
+      </script>
+  </head>
+  <body onload="calculateCovid();">
+
+    <div>
+        <input type="number" value="4.0", class="inp" id="prevalance_ratio", onchange="calculateCovid()"/> [Assumed] Ratio of subpopulation per capita covid rates, i.e. (daily vaxed cases / vaxed pop) / (daily unvax cases / unvax pop)
+    </div>
+
+    <div>
+        <input type="number" value="64.9" class="inp" id="local_vaccination_rate", onchange="calculateCovid()"/> Local vaccination rate [%] (preferably: fully vaccinated, entire population)
+    </div>
+
+    <hr>
+    <div>
+        Predicted total rate multiplier: <span id="total_rate_multiplier">0</span>
+    </div>
+
+    This is also the [predicted] fraction of current covid patients who are breakthrough cases in your area
+  </body> 
+</html>
