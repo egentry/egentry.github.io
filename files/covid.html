@@ -14,8 +14,9 @@
 
         let total_rate_multiplier = overall_rate_rel**-1
         let total_rate_multiplier_percentage = (100*(overall_rate_rel**-1)).toFixed(1)
-
+        let breakthrough_percentage = (100*total_rate_multiplier * local_vaccination_rate).toFixed(1)
         document.getElementById("total_rate_multiplier").innerHTML = total_rate_multiplier_percentage + "%";
+        document.getElementById("breakthrough_percentage").innerHTML = breakthrough_percentage + "%";
 
         }
       </script>
@@ -35,8 +36,12 @@
     <div>
         Predicted total rate multiplier: <span id="total_rate_multiplier">0</span>
     </div>
+    <div>
+        Predicted fraction of cases that are breakthroughs: <span id="breakthrough_percentage">0</span>
+    </div>
 
-    This is also the [predicted] fraction of current covid patients who are breakthrough cases in your area
+    <br>
+    I.e. if the total case rate for your region is 123 cases/day/100k, and your multiplier is 45.6%, then the case rate among vaccinated people is 123*.456 = 56 cases/day/100k vaccinated people.
     
     <h1>Notes</h1>
     
