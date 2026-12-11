@@ -7,7 +7,7 @@ redirect_from:
   - /useful-links
 ---
 
-This is partially for my own reference, partially for your reference if you find them useful.
+This is a collection of references that I've shared with junior scientists to help them get oriented in a few fields I've worked in.
 
 # Machine Learning
 
