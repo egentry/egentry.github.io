@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "First-Author Publications"
+title: "First-Author Publications (public only; no private industry papers)"
 permalink: /publications/
 author_profile: true
 ---

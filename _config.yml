@@ -81,10 +81,10 @@ analytics:
 # Site Author
 author:
   name             : "Eric S. Gentry"
-  avatar           : "EricGentry_2019_01_01.jpg"
-  bio              : "Applied Scientist<br>BS: MIT '14<br>PhD: UCSC '19"
-  location         : "Seattle, WA"
-  employer         : "Amazon"
+  avatar           : "EricGentry_2024.jpg"
+  bio              : "Machine Learning Engineer<br>BS: MIT '14<br>PhD: UCSC '19"
+  location         : "Boulder, CO"
+  employer         : "Reddit"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=sTUrY2MAAAAJ"
   email            : "gentry.e@gmail.com"
